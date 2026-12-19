@@ -316,4 +316,10 @@ Este projeto está licenciado sob a licença MIT. Consulte o arquivo [LICENSE](L
 
 ## Autores
 
--------
+| [<img src="https://github.com/ThaysonScript.png" width="100px"/>](https://github.com/ThaysonScript) | 
+|:---:|
+| **[ThaysonScript](https://github.com/ThaysonScript)** |
+
+| [<img src="https://github.com/TheSerian.png" width="100px"/>](https://github.com/TheSerian) |
+|:---:|
+| **[TheSerian](https://github.com/TheSerian)** |
