@@ -310,6 +310,44 @@ O projeto está em desenvolvimento e sua implementação será organizada em eta
 7. Implementação do monitoramento.
 8. Integração e validação das funcionalidades.
 
+## Referências e trabalhos relacionados
+
+Os trabalhos abaixo abordam conceitos relacionados à arquitetura do projeto, incluindo agentes de IA, orquestração de ferramentas, granularidade de interfaces, sistemas de recomendação e processamento de dados em larga escala.
+
+### Orquestração e granularidade de ferramentas
+
+1. **[CIPO: Counterfactual Imagination Policy Optimization for Adaptive Tool Granularity Selection (2026)](https://arxiv.org/abs/2610.04991)**  
+   Investiga a seleção adaptativa entre ferramentas atômicas e habilidades compostas, utilizando otimização de políticas e avaliações contrafactuais.
+
+2. **[MCP-GRANITE Benchmark: GRANularity Interface TEsting for MCP-Based LLM Agents (2026)](https://arxiv.org/abs/2609.24161)**  
+   Apresenta um benchmark para avaliar diferentes níveis de granularidade de ferramentas em agentes baseados em Model Context Protocol (MCP).
+
+3. **[TRAJECT-Bench: A Trajectory-Aware Benchmark for Evaluating Agentic Tool Use (2026)](https://openreview.net/forum?id=TZWnWvsQ0X)**  
+   Propõe uma avaliação de trajetórias de agentes, considerando seleção de ferramentas, parametrização e sequência de execução.
+
+### Agentes de IA e sistemas de recomendação
+
+4. **[RecToolBench: Benchmarking Recommendation-Specific Tool Orchestration under Fuzzy User Intent (2026)](https://aclanthology.org/2026.findings-emnlp.1132/)**  
+   Apresenta um benchmark para avaliar agentes de recomendação que utilizam ferramentas em tarefas com diferentes níveis de complexidade e intenção do usuário.
+
+5. **[Multi-Agent Collaborative Filtering: Orchestrating Users and Items for Agentic Recommendations (2026)](https://doi.org/10.1145/3774904.3792931)**  
+   Explora uma arquitetura multiagente para recomendação colaborativa, utilizando agentes associados a usuários e itens para melhorar as recomendações.
+
+### Agentes de dados e processamento em larga escala
+
+6. **[Both Ends Count! Just How Good are LLM Agents at "Text-to-Big SQL"? (2026)](https://arxiv.org/abs/2602.21480)**  
+   Investiga o desempenho de agentes de linguagem em consultas sobre grandes volumes de dados, considerando eficiência, latência e custos de execução.
+
+7. **[Can AI Agents Answer Your Data Questions? A Benchmark for Data Agents (2026)](https://aclanthology.org/2026.emnlp-main.1872/)**  
+   Apresenta um benchmark para avaliar agentes capazes de responder perguntas utilizando múltiplas fontes de dados e sistemas de gerenciamento de bancos de dados.
+
+8. **[DABstep: Data Agent Benchmark for Multi-step Reasoning (2025)](https://arxiv.org/abs/2506.23719)**  
+   Apresenta um benchmark de tarefas de análise de dados que exigem raciocínio em múltiplas etapas, processamento computacional e interpretação de informações.
+
+---
+
+*Esta lista reúne trabalhos relacionados aos conceitos e tecnologias explorados no projeto.*
+
 ## Licença
 
 Este projeto está licenciado sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE) para mais informações.
